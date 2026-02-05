@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+
+# Database
+*.db
+*.sqlite3
+
+# Logs and Data
+logs/
+*.log
+data/accident_*.jpg
+data/training_collection/
+!data/traffic_sample_*.mp4
+
+# OS
+.DS_Store
+Thumbs.db
