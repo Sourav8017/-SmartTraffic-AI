@@ -1,8 +1,6 @@
 # 🚦 SmartTraffic AI v2.0
 
-> **Industry-Grade Intelligent Traffic Management System**
->
-> *Winner of the "Cleanest Code" Award (Self-Proclaimed)* 🏆
+
 
 SmartTraffic AI is a real-time computer vision system designed to optimize traffic flow, detect accidents instantly, and adapt to environmental conditions. Built with **YOLOv8**, **ByteTrack**, and **Python 3.10**, it features a modular architecture ready for edge deployment.
 
